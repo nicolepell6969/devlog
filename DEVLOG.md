@@ -6,3 +6,4 @@ Catatan ngoding harian.
 - 20:19:50 WIB — Talk is cheap. Show me the code. — Linus Torvalds
 - 20:19:52 WIB — Make it work, make it right, make it fast. — Kent Beck
 - 20:19:54 WIB — Experience is the name everyone gives to their mistakes. — Oscar Wilde
+- 20:19:56 WIB — Simplicity is the soul of efficiency. — Austin Freeman
