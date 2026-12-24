@@ -5,3 +5,4 @@ Catatan ngoding harian.
 ## 2026-12-24
 - 20:19:50 WIB — Talk is cheap. Show me the code. — Linus Torvalds
 - 20:19:52 WIB — Make it work, make it right, make it fast. — Kent Beck
+- 20:19:54 WIB — Experience is the name everyone gives to their mistakes. — Oscar Wilde
