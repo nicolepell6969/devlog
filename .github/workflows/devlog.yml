@@ -1,0 +1,66 @@
+name: Daily Devlog
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # ~08:17 WIB tiap hari
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily-devlog
+  cancel-in-progress: false
+
+env:
+  START_DATE: "2026-12-24"   # hari pertama
+  WINDOW_DAYS: "5"           # jalan 5 hari lalu nonaktif otomatis
+  COMMITS_PER_RUN: "5"       # jumlah commit tiap hari
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Cek jendela 5 hari
+        id: window
+        run: |
+          STOP=$(date -u -d "${START_DATE} +${WINDOW_DAYS} days" +%Y-%m-%d)
+          TODAY=$(date -u +%Y-%m-%d)
+          echo "start=${START_DATE} stop=${STOP} today=${TODAY}"
+          if [[ "${TODAY}" < "${STOP}" ]]; then
+            echo "active=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "active=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Python
+        if: steps.window.outputs.active == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buat commit harian
+        if: steps.window.outputs.active == 'true'
+        run: |
+          git config user.name "nicolepell6969"
+          git config user.email "61086584+nicolepell6969@users.noreply.github.com"
+          for i in $(seq 1 "${COMMITS_PER_RUN}"); do
+            python scripts/append_entry.py
+            git add DEVLOG.md
+            git commit -m "chore(devlog): entri harian ${i}/${COMMITS_PER_RUN}"
+            sleep 2
+          done
+          git push
+
+      - name: Nonaktifkan otomatis setelah jendela selesai
+        if: steps.window.outputs.active == 'false'
+        run: |
+          echo "Jendela ${WINDOW_DAYS} hari selesai — menonaktifkan workflow."
+          curl -sS -X PUT \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/devlog.yml/disable" || true
