@@ -11,3 +11,4 @@ Catatan ngoding harian.
 
 ## 2026-12-25
 - 14:41:25 WIB — Weeks of coding can save you hours of planning. — anon
+- 14:41:27 WIB — The best error message is the one that never shows up. — Thomas Fuchs
