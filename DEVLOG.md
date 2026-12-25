@@ -13,3 +13,4 @@ Catatan ngoding harian.
 - 14:41:25 WIB — Weeks of coding can save you hours of planning. — anon
 - 14:41:27 WIB — The best error message is the one that never shows up. — Thomas Fuchs
 - 14:41:29 WIB — Good code is its own best documentation. — Steve McConnell
+- 14:41:32 WIB — The most disastrous thing is to use a computer as a TV. — anon
