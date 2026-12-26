@@ -15,3 +15,6 @@ Catatan ngoding harian.
 - 14:41:29 WIB — Good code is its own best documentation. — Steve McConnell
 - 14:41:32 WIB — The most disastrous thing is to use a computer as a TV. — anon
 - 14:41:34 WIB — The most disastrous thing is to use a computer as a TV. — anon
+
+## 2026-12-26
+- 14:17:26 WIB — A good programmer looks both ways before crossing a one-way street. — Doug Linder
