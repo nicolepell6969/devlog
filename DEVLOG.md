@@ -20,3 +20,4 @@ Catatan ngoding harian.
 - 14:17:26 WIB — A good programmer looks both ways before crossing a one-way street. — Doug Linder
 - 14:17:28 WIB — Programs must be written for people to read. — Abelson & Sussman
 - 14:17:30 WIB — Premature optimization is the root of all evil. — Donald Knuth
+- 14:17:32 WIB — Good code is its own best documentation. — Steve McConnell
