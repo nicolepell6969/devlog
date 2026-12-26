@@ -21,3 +21,4 @@ Catatan ngoding harian.
 - 14:17:28 WIB — Programs must be written for people to read. — Abelson & Sussman
 - 14:17:30 WIB — Premature optimization is the root of all evil. — Donald Knuth
 - 14:17:32 WIB — Good code is its own best documentation. — Steve McConnell
+- 14:17:34 WIB — The best error message is the one that never shows up. — Thomas Fuchs
