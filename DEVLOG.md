@@ -27,3 +27,4 @@ Catatan ngoding harian.
 - 14:16:57 WIB — A good programmer looks both ways before crossing a one-way street. — Doug Linder
 - 14:17:00 WIB — Weeks of coding can save you hours of planning. — anon
 - 14:17:02 WIB — Simplicity is the soul of efficiency. — Austin Freeman
+- 14:17:04 WIB — The most disastrous thing is to use a computer as a TV. — anon
