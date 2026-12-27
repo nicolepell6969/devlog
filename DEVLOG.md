@@ -25,3 +25,4 @@ Catatan ngoding harian.
 
 ## 2026-12-27
 - 14:16:57 WIB — A good programmer looks both ways before crossing a one-way street. — Doug Linder
+- 14:17:00 WIB — Weeks of coding can save you hours of planning. — anon
