@@ -22,3 +22,6 @@ Catatan ngoding harian.
 - 14:17:30 WIB — Premature optimization is the root of all evil. — Donald Knuth
 - 14:17:32 WIB — Good code is its own best documentation. — Steve McConnell
 - 14:17:34 WIB — The best error message is the one that never shows up. — Thomas Fuchs
+
+## 2026-12-27
+- 14:16:57 WIB — A good programmer looks both ways before crossing a one-way street. — Doug Linder
