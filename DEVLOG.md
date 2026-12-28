@@ -32,3 +32,4 @@ Catatan ngoding harian.
 
 ## 2026-12-28
 - 15:08:33 WIB — Good code is its own best documentation. — Steve McConnell
+- 15:08:35 WIB — Programming isn't about what you know; it's about what you can figure out. — Chris Pine
