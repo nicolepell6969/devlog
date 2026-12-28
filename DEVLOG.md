@@ -35,3 +35,4 @@ Catatan ngoding harian.
 - 15:08:35 WIB — Programming isn't about what you know; it's about what you can figure out. — Chris Pine
 - 15:08:37 WIB — Code is like humor. When you have to explain it, it's bad. — Cory House
 - 15:08:39 WIB — Programming isn't about what you know; it's about what you can figure out. — Chris Pine
+- 15:08:41 WIB — Deleted code is debugged code. — Jeff Sickel
